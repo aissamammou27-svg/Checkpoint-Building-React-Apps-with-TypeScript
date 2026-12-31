@@ -1,0 +1,29 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: #182847;
+  background: #f3f6fc;
+  font: 16px/1.55 system-ui, sans-serif;
+}
+main { width: min(92%, 1050px); margin: clamp(32px, 10vh, 120px) auto }
+header, h2 { display: flex; align-items: center; gap: 12px }
+header { color: #235cb2; font-weight: 700 }
+h1 { margin: 26px 0 12px; font-size: clamp(2.45rem, 6vw, 4rem); line-height: 1.1; letter-spacing: -.055em }
+p { margin: 0 }
+main > p { max-width: 60ch; color: #566784; font-size: 1.08rem }
+.examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 36px; align-items: start }
+article { background: white; border: 1px solid #dce3ee; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 25px #243d6b09 }
+h2 { font: 600 1rem monospace; margin: 0; padding: 20px 24px; border-bottom: 1px solid #e5eaf2 }
+h2 span { padding: 6px 9px; border-radius: 8px; color: #2057ad; background: #eaf2ff }
+.preview { padding: 34px 26px; font-size: 2rem; font-weight: 700; letter-spacing: -.04em; overflow-wrap: anywhere }
+.preview:has(label), .preview > div:has(button) { display: flex; flex-direction: column; justify-content: space-between; min-height: 232px }
+.preview > div:has(button) { min-height: 164px; align-items: flex-start }
+label, button, input { font: 500 1rem system-ui, sans-serif; letter-spacing: normal }
+label { font-size: .85rem; color: #566784; margin-top: 16px }
+input, button { display: block; border: 1px solid #ccd6e7; border-radius: 10px; padding: 12px 16px; min-height: 48px }
+input { margin-top: 6px; width: 100%; color: #182847 }
+button { cursor: pointer; background: #235eca; border: none; color: white; width: 100% }
+button:hover { background: #1749a4 }
+summary { padding: 16px 26px; cursor: pointer; color: #2258af; font-weight: 600; background: #fafbfe; border-top: 1px solid #e5eaf2 }
+pre { background: #13203b; color: #d4e7ff; padding: 20px; font: 14px/1.65 monospace; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere }
+@media(max-width: 760px) { .examples { grid-template-columns: 1fr } }
